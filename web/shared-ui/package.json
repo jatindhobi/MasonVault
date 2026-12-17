@@ -1,0 +1,16 @@
+{
+  "name": "@masonvault/shared-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared UI components and Tailwind CSS 3.4 design tokens for MasonVault",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tailwind-preset": "./tailwind.preset.cjs"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}

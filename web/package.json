@@ -1,0 +1,21 @@
+{
+  "name": "masonvault-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MasonVault frontend monorepo (public-website, user-panel, web-admin, shared-ui)",
+  "workspaces": [
+    "shared-ui",
+    "public-website",
+    "user-panel",
+    "web-admin"
+  ],
+  "scripts": {
+    "dev:public": "npm --workspace=@masonvault/public-website run dev",
+    "dev:user": "npm --workspace=@masonvault/user-panel run dev",
+    "dev:admin": "npm --workspace=@masonvault/web-admin run dev",
+    "build": "npm run build:public && npm run build:user && npm run build:admin",
+    "build:public": "npm --workspace=@masonvault/public-website run build",
+    "build:user": "npm --workspace=@masonvault/user-panel run build",
+    "build:admin": "npm --workspace=@masonvault/web-admin run build"
+  }
+}
